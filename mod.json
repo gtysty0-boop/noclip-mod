@@ -1,0 +1,41 @@
+{
+    "geode": "6.2.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "player.simple-noclip",
+    "name": "Simple Noclip",
+    "version": "v1.0.0",
+    "developer": "Player",
+    "description": "Noclip that you can turn on and off",
+    "settings": {
+        "noclip": {
+            "name": "Noclip",
+            "description": "Obstacles can't kill you",
+            "type": "bool",
+            "default": false
+        },
+        "safe-mode": {
+            "name": "Safe Mode",
+            "description": "Don't save progress or rewards for attempts where noclip saved you",
+            "type": "bool",
+            "default": true
+        },
+        "show-label": {
+            "name": "Show Label",
+            "description": "Show a small Noclip label while playing",
+            "type": "bool",
+            "default": true
+        },
+        "toggle-key": {
+            "name": "Toggle Noclip Key",
+            "description": "Turns noclip on and off during a level",
+            "type": "keybind",
+            "category": "gameplay",
+            "default": "N"
+        }
+    }
+}
